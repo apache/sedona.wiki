@@ -10,5 +10,5 @@
 |        0.3       	| Major updates: Significantly shorten query time on spatial join for skewed data; Support load balanced spatial partitioning methods (also serve as the global index); Optimize code for iterative spatial data mining 	|
 |        0.2       	| Improve code structure and refactor API                                                    																																|
 |        0.1       	| Support spatial range, join and Knn               																																										|
-|   Master branch  	| even with 0.3.2                                                                                                                                                                                                     	 	|
-| Spark 1.X branch 	| even with 0.3.2 but only supports Apache Spark 1.X        																																								|
+|   Master branch  	| Contain latest code                                                                                                                                                                                                   	 	|
+| Spark 1.X branch 	| Contain latest code but only supports Apache Spark 1.X        																																								|
