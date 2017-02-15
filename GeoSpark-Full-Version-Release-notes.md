@@ -1,5 +1,5 @@
 
-##  Version information ([Full List](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSpark-Full-Version-Release-notes))
+##  Version information ([more](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSpark-Full-Version-Release-notes))
 
 
 |      Version     	| Summary                                                                                                                                                                                                               	|
