@@ -17,7 +17,7 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
 
   Format:
   `
-   ./bin/spark-shell --packages org.datasyslab:geospark:GEOSPARK_VERSION_YOU_WANT
+   ./bin/spark-shell --packages org.datasyslab:geospark:GEOSPARK_VERSION
   `
 
   Example:
