@@ -12,14 +12,28 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
 ### How to use GeoSpark APIs in an interactive Spark shell (Scala)
 
 1. Have your Spark cluster ready.
-2. Download [pre-compiled GeoSpark jar](https://github.com/DataSystemsLab/GeoSpark/releases) under "Release" tag.
-3. Run Spark shell with GeoSpark as a dependency.
+
+2. Run Spark shell with [GeoSpark Maven Coordinate](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSpark-Maven-Central-Coordinates). Spark will automatically download GeoSpark from Maven Central.
+
+  Format:
+  `
+   ./bin/spark-shell --packages org.datasyslab:geospark:GEOSPARK_VERSION_YOU_WANT
+  `
+
+  Example:
+  `
+   ./bin/spark-shell --packages org.datasyslab:geospark:0.5.1
+  `
+
+3. That's it! You can now call GeoSpark APIs directly in your Spark shell!
+
+PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scala shell.
 
   `
   ./bin/spark-shell --jars GeoSpark_COMPILED.jar
   `
 
-3. You can now call GeoSpark APIs directly in your Spark shell!
+[Pre-compiled GeoSpark jar](https://github.com/DataSystemsLab/GeoSpark/releases) is under "Release" tag.
 
 ### How to use GeoSpark APIs in a self-contained Spark application (Scala and Java)
 
