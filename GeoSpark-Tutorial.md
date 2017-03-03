@@ -22,7 +22,7 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
 
   Example:
   `
-   ./bin/spark-shell --packages org.datasyslab:geospark:0.5.1
+   ./bin/spark-shell --packages org.datasyslab:geospark:0.5.2
   `
 
 3. That's it! You can now call GeoSpark APIs directly in your Spark shell!
