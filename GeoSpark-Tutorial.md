@@ -24,7 +24,13 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
   `
    ./bin/spark-shell --packages org.datasyslab:geospark:0.5.2
   `
-
+  
+  Note that sometimes you need to specify Spark Master IP:
+  
+  ```
+     ./bin/spark-shell --master spark://localhost:7077 --packages org.datasyslab:geospark:0.5.2
+  ```
+  
 3. That's it! You can now call GeoSpark APIs directly in your Spark shell!
 
 PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scala shell.
