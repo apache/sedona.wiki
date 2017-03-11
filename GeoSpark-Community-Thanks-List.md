@@ -10,5 +10,4 @@ We appreciate the help and suggestions from the following GeoSpark users (The li
 * @TBuc
 * @geoHeil
 * @aldayj-intific
-
-...
+* ...
