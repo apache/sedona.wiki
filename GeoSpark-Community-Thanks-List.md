@@ -8,4 +8,5 @@ We appreciate the help and suggestions from the following GeoSpark users (The li
 * @samchorlton
 * @Tsarazin
 * @TBuc
-* ...
+* @geoHeil
+* @aldayj-intific
