@@ -4,26 +4,6 @@ GeoSpark extends RDDs to form Spatial RDDs (SRDDs) and efficiently partitions SR
 
 **Supported Spatial RDDs: PointRDD, RectangleRDD, PolygonRDD, LineStringRDD**
 
-## Supported data format
-**Native input format support**
-
-Comma-Separated Values (**FileDataSplitter.CSV**), Tab-separated values (**FileDataSplitter.TSV**), Well-Known Text (**FileDataSplitter.WKT**), and  GeoJSON (**FileDataSplitter.GeoJSON**) as the input formats. Users only need to specify input format as Splitter and the start and end offset (if necessary) of spatial fields in one row when call Constructors.
-
-**User-supplied input format mapper**
-
-Examples: [user-supplied input format mapper](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/main/java/org/datasyslab/geospark/showcase)
-
-You can load your mapper like this:
-
-```
-mySpatialRDD = PointRDD(sparkContext, InputLocation, userSuppliedMapper);
-mySpatialRDD = PointRDD(sparkContext, InputLocation, PartitionNum, userSuppliedMapper);
-
-mySpatialRDD = LineStringRDD(sparkContext, InputLocation, userSuppliedMapper);
-mySpatialRDD = LineStringRDD(sparkContext, InputLocation, PartitionNum, userSuppliedMapper);
-...
-
-```
 
 ## Important features
 
