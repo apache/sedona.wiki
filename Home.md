@@ -4,3 +4,4 @@
 * [GeoSpark Important Features](./GeoSpark-Important-Features)
 * [GeoSpark Tutorial](./GeoSpark-Tutorial)
 * [GeoSpark Scala and Java API](./GeoSpark-Scala-and-Java-API)
+* [GeoSpark Runnable DEMO](./GeoSpark-Runnable-DEMO)
