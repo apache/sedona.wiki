@@ -62,10 +62,5 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/test/resources)
 
-## Scala and Java API usage
-
-Note: Scala can call Java APIs seamlessly. That means GeoSpark Scala users use the same APIs with GeoSpark Java users.
-
-Please refer to [GeoSpark Scala and Java API Usage](http://www.public.asu.edu/~jiayu2/geospark/javadoc/)
 
 
