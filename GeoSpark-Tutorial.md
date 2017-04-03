@@ -50,7 +50,9 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 ### GeoSpark Programming Examples (Scala)
 
-[GeoSpark Scala Example for GeoSpark 0.4 or later](https://gist.github.com/jiayuasu/e3571e982c518bb522e6c6c962207255)
+[GeoSpark Scala Example for GeoSpark 0.6 or later](https://gist.github.com/jiayuasu/84029bc9877804b876d209936e5b757c)
+
+[GeoSpark Scala Example for GeoSpark 0.4 and 0.5](https://gist.github.com/jiayuasu/e3571e982c518bb522e6c6c962207255)
 
 [GeoSpark Scala Example for GeoSpark 0.3.x](https://gist.github.com/jiayuasu/bcecaa2e9e6f280a0f9a72bb7549ffaa)
 
