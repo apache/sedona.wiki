@@ -21,4 +21,4 @@ GeoSpark currently provides native support for Inside, Overlap, DatasetBoundary,
 
 ### Spatial Operation
 
-GeoSpark so far provides **Spatial Range Query**, **Spatial Join Query**, and **Spatial K Nearest Neighbors Query**.
+GeoSpark so far provides **Spatial Range Query**, **Spatial Join Query**, **Distance Join Query** and **Spatial K Nearest Neighbors Query**.
