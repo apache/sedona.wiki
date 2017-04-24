@@ -58,9 +58,9 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/test/resources)
 
-### GeoSpark Programming Examples (Java)
+### GeoSpark Programming Examples (Latest GeoSpark version, Java)
 
-[GeoSpark Java Example](https://github.com/DataSystemsLab/GeoSpark/blob/master/src/main/java/org/datasyslab/geospark/showcase/Example.java)
+[GeoSpark Java Example](https://github.com/DataSystemsLab/GeoSpark/blob/master/core/src/main/java/org/datasyslab/geospark/showcase/Example.java)
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/test/resources)
 
