@@ -8,7 +8,7 @@
   * [Scala and Java API](./GeoSpark-Scala-and-Java-API)
 * Babylon visualization system
   * [Maven Central Coordinates](./Babylon-Maven-Central-Coordinates)
-  * [Runnable DEMO](./GeoSpark-Runnable-DEMO)
+  * [Runnable DEMO](./Babylon-Runnable-DEMO)
   * [Tutorial](./Babylon-Tutorial)
   * [Scala and Java API](./Babylon-Scala-and-Java-API)
 
