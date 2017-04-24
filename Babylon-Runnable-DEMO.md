@@ -1,0 +1,3 @@
+Here is a Babylon runnable demo: [DEMO](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java): https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java
+
+Please clone the entire GeoSpark repository and run this Example.java file on your local machine. Then you will see a DEMO folder which contains generated images 
