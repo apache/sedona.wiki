@@ -14,7 +14,7 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
 
 1. Have your Spark cluster ready.
 
-2. Run Spark shell with [GeoSpark Maven Coordinate](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSpark-Maven-Central-Coordinates). Spark will automatically download GeoSpark and Babylon from Maven Central.
+2. Run Spark shell with [Babylon Maven Coordinate](https://github.com/DataSystemsLab/GeoSpark/wiki/Babylon-Maven-Central-Coordinates). Spark will automatically download GeoSpark and Babylon from Maven Central.
 
   Format:
   `
@@ -32,9 +32,9 @@ Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for
      ./bin/spark-shell --master spark://localhost:7077 --packages org.datasyslab:geospark:0.6.1,org.datasyslab:babylon:0.1.1
   ```
   
-3. That's it! You can now call GeoSpark APIs directly in your Spark shell!
+3. That's it! You can now call Babylon APIs directly in your Spark shell!
 
-PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scala shell.
+PS: You also can compile/modify Babylon by yourself and load it into Spark Scala shell.
 
   `
   ./bin/spark-shell --jars GeoSpark_COMPILED.jar,Babylon_COMPILED.jar
@@ -46,7 +46,7 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 1. Create your own Apache Spark project in Scala or Java
 2. Add GeoSpark and Babylon Maven coordinates into your project dependencies.
-4. You can now use GeoSpark APIs in your Spark program!
+4. You can now use Babylon APIs in your Spark program!
 5. Use spark-submit to submit your compiled self-contained Spark program.
 
 ### Babylon Programming Examples (Scala)
