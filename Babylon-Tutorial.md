@@ -53,13 +53,13 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 [Babylon Scala Example for Babylon 0.1.1 or later](https://gist.github.com/jiayuasu/84029bc9877804b876d209936e5b757c)
 
-[Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/test/resources)
+[Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/test/resources)
 
 ### Babylon Programming Examples (Java)
 
 [Babylon Java Example for Babylon 0.1.1 or later](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java)
 
-[Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/test/resources)
+[Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/test/resources)
 
 
 
