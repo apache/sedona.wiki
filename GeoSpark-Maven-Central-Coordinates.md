@@ -3,7 +3,7 @@ The following version supports Apache Spark 2.X versions:
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 0.6.0
+version: 0.6.1
 ```
 
 The following version supports Apache Spark 1.X versions:
@@ -18,5 +18,5 @@ Sometimes GeoSpark has a snapshot for the upcoming release:
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 0.6.0-snapshot
+version: 0.6.1-snapshot
 ```
