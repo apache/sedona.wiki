@@ -1,5 +1,6 @@
 # GeoSpark Wiki
 * GeoSpark core
+  * [Release notes](./GeoSpark-Full-Version-Release-notes)
   * [Maven Central Coordinates](./GeoSpark-Maven-Central-Coordinates)
   * [Important Features](./GeoSpark-Important-Features)
   * [Supported Input Format](./Supported-input-format)
@@ -7,6 +8,7 @@
   * [Tutorial](./GeoSpark-Tutorial)
   * [Scala and Java API](./GeoSpark-Scala-and-Java-API)
 * Babylon visualization system
+  * [Release notes](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates](./Babylon-Maven-Central-Coordinates)
   * [Runnable DEMO](./Babylon-Runnable-DEMO)
   * [Tutorial](./Babylon-Tutorial)
