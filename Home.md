@@ -1,12 +1,14 @@
 # GeoSpark Wiki
-
-* [GeoSpark Maven Central Coordinates](./GeoSpark-Maven-Central-Coordinates)
-* [GeoSpark Important Features](./GeoSpark-Important-Features)
-* [GeoSpark Supported Input Format](./Supported-input-format)
-* [GeoSpark Runnable DEMO](./GeoSpark-Runnable-DEMO)
-* [GeoSpark Tutorial](./GeoSpark-Tutorial)
-* [GeoSpark Scala and Java API](./GeoSpark-Scala-and-Java-API)
-* [Babylon Runnable DEMO](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java)
-* [Babylon Tutorial](./Babylon-Tutorial)
-* [Babylon Scala and Java API](./Babylon-Scala-and-Java-API)
+* GeoSpark core
+  * [Maven Central Coordinates](./GeoSpark-Maven-Central-Coordinates)
+  * [Important Features](./GeoSpark-Important-Features)
+  * [Supported Input Format](./Supported-input-format)
+  * [Runnable DEMO](./GeoSpark-Runnable-DEMO)
+  * [Tutorial](./GeoSpark-Tutorial)
+  * [Scala and Java API](./GeoSpark-Scala-and-Java-API)
+* Babylon visualization system
+  * [Maven Central Coordinates](./GeoSpark-Maven-Central-Coordinates)
+  * [Runnable DEMO](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java)
+  * [Tutorial](./Babylon-Tutorial)
+  * [Scala and Java API](./Babylon-Scala-and-Java-API)
 
