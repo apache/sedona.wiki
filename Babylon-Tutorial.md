@@ -51,7 +51,7 @@ PS: You also can compile/modify Babylon by yourself and load it into Spark Scala
 
 ### Babylon Programming Examples (Scala)
 
-[Babylon Scala Example for Babylon 0.1.1 or later](https://gist.github.com/jiayuasu/84029bc9877804b876d209936e5b757c)
+[Babylon Scala Example for Babylon 0.1.1 or later](https://gist.github.com/jiayuasu/fa009ed27c0f363572d9a4282257b651)
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/test/resources)
 
