@@ -1,4 +1,4 @@
-## How to get started (For GeoSpark Scala and Java developers)
+## How to get started (For Babylon Scala and Java developers)
 
 
 ### Prerequisites
