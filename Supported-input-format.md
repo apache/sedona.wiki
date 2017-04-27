@@ -7,7 +7,7 @@ Comma-Separated Values (**FileDataSplitter.CSV**), Tab-separated values (**FileD
 ### User-supplied input format mapper
 
 Examples: 
-* [Java user-supplied input format mapper (Point, LineString, Polygon)](https://github.com/DataSystemsLab/GeoSpark/tree/master/src/main/java/org/datasyslab/geospark/showcase)
+* [Java user-supplied input format mapper (Point, LineString, Polygon)](https://github.com/DataSystemsLab/GeoSpark/tree/master/core/src/main/java/org/datasyslab/geospark/showcase)
 * [Scala user-supplied input format mapper (Polygon)](https://github.com/geoHeil/geoSparkScalaSample/blob/master/src/main/scala/myOrg/CustomInputMapperWKT.scala)
 
 You can load your mapper like this:
