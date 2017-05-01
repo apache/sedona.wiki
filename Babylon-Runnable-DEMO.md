@@ -1,3 +1,9 @@
-Here is a Babylon runnable demo: [DEMO](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java): https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java
+## Babylon Scala Runnable DEMO
+[Scala Runnable Example](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/main/scala/org/datasyslab/geospark/showcase)
 
-Please clone the entire GeoSpark repository and run this Example.java file on your local machine. Then you will see a DEMO folder which contains generated images 
+## Babylon Java Runnable Demo
+[Java Runnable Example](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/main/java/org/datasyslab/babylon/showcase)
+
+## Steps
+1. Clone the entire repository or download the source code
+2. Directly run the demo file in your Scala or Java IDE. Note: You may need to remove `<scope>provided</scope>` tag of Apache Spark dependency (in POM.xml)
