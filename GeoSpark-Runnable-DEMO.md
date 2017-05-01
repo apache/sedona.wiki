@@ -1,5 +1,9 @@
-## GeoSpark Scala DEMO
+## GeoSpark Scala Runnable DEMO
+[Scala Runnable Example](https://github.com/DataSystemsLab/GeoSpark/tree/master/core/src/main/scala/org/datasyslab/geospark/showcase)
 
-Here is a runnable GeoSpark Scala DEMO project provided by a GeoSpark user: [https://github.com/geoHeil/geoSparkScalaSample](https://github.com/geoHeil/geoSparkScalaSample)
+## GeoSpark Java Runnable Demo
+[Java Runnable Example](https://github.com/DataSystemsLab/GeoSpark/tree/master/core/src/main/java/org/datasyslab/geospark/showcase)
 
-Thank Georg Heiler (@ geoHeil) for providing this DEMO!
+## Steps
+1. Clone the entire repository or download the source code
+2. Directly run the demo file in your Scala or Java IDE. Note: You may need to remove `<scope>provided</scope>` tag of Apache Spark dependency (in POM.xml)
