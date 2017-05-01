@@ -5,7 +5,7 @@
 
 1. Apache Spark 2.X releases (Apache Spark 1.X releases support available in GeoSpark for Spark 1.X branch)
 2. JDK 1.7 or later
-3. **GeoSpark 0.5.0 or later**
+3. Find a proper GeoSpark version. ([Click here](https://github.com/DataSystemsLab/GeoSpark/wiki/Babylon-GeoSpark-compatibility))
 4. You might need to modify the dependencies in "POM.xml" and make it consistent with your environment.
 
 Note: GeoSpark Master branch supports Apache Spark 2.X releases and GeoSpark for Spark 1.X branch supports Apache Spark 1.X releases. Please refer to the proper branch you need.
