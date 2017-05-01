@@ -18,5 +18,5 @@ Sometimes GeoSpark has a snapshot for the upcoming release:
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 0.6.1-snapshot
+version: 0.6.2-snapshot
 ```
