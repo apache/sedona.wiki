@@ -10,6 +10,7 @@
 * Babylon visualization system
   * [Release notes](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates](./Babylon-Maven-Central-Coordinates)
+  * [Babylon GeoSpark compatibility](./Babylon-GeoSpark-compatibility)
   * [Latest Runnable DEMO](./Babylon-Runnable-DEMO)
   * [Tutorial](./Babylon-Tutorial)
   * [Scala and Java API](./Babylon-Scala-and-Java-API)
