@@ -4,13 +4,13 @@
   * [Maven Central Coordinates](./GeoSpark-Maven-Central-Coordinates)
   * [Important Features](./GeoSpark-Important-Features)
   * [Supported Input Format](./Supported-input-format)
-  * [Runnable DEMO](./GeoSpark-Runnable-DEMO)
+  * [Latest Runnable DEMO](./GeoSpark-Runnable-DEMO)
   * [Tutorial](./GeoSpark-Tutorial)
   * [Scala and Java API](./GeoSpark-Scala-and-Java-API)
 * Babylon visualization system
   * [Release notes](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates](./Babylon-Maven-Central-Coordinates)
-  * [Runnable DEMO](./Babylon-Runnable-DEMO)
+  * [Latest Runnable DEMO](./Babylon-Runnable-DEMO)
   * [Tutorial](./Babylon-Tutorial)
   * [Scala and Java API](./Babylon-Scala-and-Java-API)
 
