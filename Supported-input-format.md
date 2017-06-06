@@ -2,7 +2,7 @@
 ## Create Spatial RDDs from data
 ### Native input format support
 
-Comma-Separated Values (**FileDataSplitter.CSV**), Tab-separated values (**FileDataSplitter.TSV**), Well-Known Text (**FileDataSplitter.WKT**), and  GeoJSON (**FileDataSplitter.GeoJSON**)
+Comma-Separated Values (**FileDataSplitter.CSV**), Tab-separated values (**FileDataSplitter.TSV**), Well-Known Text (**FileDataSplitter.WKT**), and  single line GeoJSON (**FileDataSplitter.GeoJSON**)
 
 Users only need to specify input format as Splitter and the start and end offset (if necessary) of spatial fields in one row when call Constructors.
 
