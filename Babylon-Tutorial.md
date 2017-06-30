@@ -50,16 +50,15 @@ PS: You also can compile/modify Babylon by yourself and load it into Spark Scala
 5. Use spark-submit to submit your compiled self-contained Spark program.
 
 ### Babylon Programming Examples (Scala)
-[Babylon Scala Runnable Example for the latest release](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/main/scala/org/datasyslab/geospark/showcase)
+[Babylon Scala Runnable Example for the latest release](https://github.com/jiayuasu/GeoSparkTemplateProject)
 
 [Babylon Scala Example for Babylon 0.1.1 or later](https://gist.github.com/jiayuasu/fa009ed27c0f363572d9a4282257b651)
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/test/resources)
 
 ### Babylon Programming Examples (Java)
-[Babylon Java Runnable Example for the latest release](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/main/java/org/datasyslab/babylon/showcase)
+[Babylon Java Runnable Example for the latest release](https://github.com/jiayuasu/GeoSparkTemplateProject)
 
-[Babylon Java Example for Babylon 0.1.1 or later](https://github.com/DataSystemsLab/GeoSpark/blob/master/babylon/src/main/java/org/datasyslab/babylon/showcase/Example.java)
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/babylon/src/test/resources)
 
