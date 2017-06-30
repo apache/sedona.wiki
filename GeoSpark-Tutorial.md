@@ -49,7 +49,7 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 5. Use spark-submit to submit your compiled self-contained Spark program.
 
 ### GeoSpark Programming Examples (Scala)
-[GeoSpark Scala Runnable Example for the latest release](https://github.com/DataSystemsLab/GeoSpark/tree/master/core/src/main/scala/org/datasyslab/geospark/showcase)
+[GeoSpark Scala Runnable Example for the latest release](https://github.com/jiayuasu/GeoSparkTemplateProject)
 
 [GeoSpark Scala Example for GeoSpark 0.6 or later](https://gist.github.com/jiayuasu/84029bc9877804b876d209936e5b757c)
 
@@ -61,7 +61,7 @@ PS: You also can compile/modify GeoSpark by yourself and load it into Spark Scal
 
 ### GeoSpark Programming Examples (Latest GeoSpark version, Java)
 
-[GeoSpark Java Example](https://github.com/DataSystemsLab/GeoSpark/blob/master/core/src/main/java/org/datasyslab/geospark/showcase/Example.java)
+[GeoSpark Java Example](https://github.com/jiayuasu/GeoSparkTemplateProject)
 
 [Test Data](https://github.com/DataSystemsLab/GeoSpark/tree/master/core/src/test/resources)
 
