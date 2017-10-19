@@ -13,10 +13,31 @@ groupId: org.datasyslab
 artifactId: geospark
 version: 0.8.2-spark-1.x
 ```
-
-Sometimes GeoSpark has a snapshot for the upcoming release:
+---
+Sometimes GeoSpark has a SNAPSHOT version for the upcoming release. "SNAPSHOT" is uppercase.
 ```
 groupId: org.datasyslab
 artifactId: geospark
 version: 0.9.0-SNAPSHOT
 ```
+In order to download SNAPSHOTs, you need to add the following repositories in your POM.XML or build.sbt
+### build.sbt
+resolvers +=
+  "Sonatype OSS Snapshots" at "https://oss.sonatype.org/content/repositories/snapshots"
+### POM.XML
+    <profiles>
+        <profile>
+            <id>allow-snapshots</id>
+            <activation><activeByDefault>true</activeByDefault></activation>
+            <repositories>
+                <repository>
+                    <id>snapshots-repo</id>
+                    <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+                    <releases><enabled>false</enabled></releases>
+                    <snapshots><enabled>true</enabled></snapshots>
+                </repository>
+            </repositories>
+        </profile>
+    </profiles>
+
+
