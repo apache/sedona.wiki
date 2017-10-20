@@ -11,7 +11,7 @@ The following version supports Apache Spark 1.X versions:
 ```
 groupId: org.datasyslab
 artifactId: babylon
-version: 0.2.2-spark-1.x
+version: 0.2.1-spark-1.x
 ```
 
 Sometimes Babylon has a snapshot for the upcoming release:
