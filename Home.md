@@ -8,10 +8,10 @@
   * [Tutorial](./GeoSpark-Tutorial)
   * [Scala and Java API](./GeoSpark-Scala-and-Java-API)
   * [Advanced Tutorial: Tune your GeoSpark Application](./Advanced-Tutorial-Tune-your-GeoSpark-Application)
-* Babylon visualization system
+* GeoSpark visualization extension (GeoSpark viz)
   * [Release notes](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates](./Babylon-Maven-Central-Coordinates)
-  * [Babylon GeoSpark compatibility](./Babylon-GeoSpark-compatibility)
+  * [GeoSpark viz and GeoSpark core compatibility](./Babylon-GeoSpark-compatibility)
   * [Latest Runnable DEMO](./Babylon-Runnable-DEMO)
   * [Tutorial](./Babylon-Tutorial)
   * [Scala and Java API](./Babylon-Scala-and-Java-API)
