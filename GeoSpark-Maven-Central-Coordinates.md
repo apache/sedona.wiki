@@ -3,7 +3,7 @@ The following version supports Apache Spark 2.X versions:
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 0.8.2
+version: 0.9.0
 ```
 
 The following version supports Apache Spark 1.X versions:
@@ -21,7 +21,7 @@ Sometimes GeoSpark has a SNAPSHOT version for the upcoming release. "SNAPSHOT" i
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 0.9.0-SNAPSHOT
+version: 1.0.0-SNAPSHOT
 ```
 In order to download SNAPSHOTs, you need to add the following repositories in your POM.XML or build.sbt
 ### build.sbt
