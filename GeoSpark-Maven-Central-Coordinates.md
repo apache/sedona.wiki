@@ -13,6 +13,9 @@ groupId: org.datasyslab
 artifactId: geospark
 version: 0.8.2-spark-1.x
 ```
+
+GeoSpark SQL Maven Central coordinate is here: [GeoSparkSQL Maven Central](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSparkSQL-Maven-Central-Coordinates)
+
 ---
 Sometimes GeoSpark has a SNAPSHOT version for the upcoming release. "SNAPSHOT" is uppercase.
 ```
