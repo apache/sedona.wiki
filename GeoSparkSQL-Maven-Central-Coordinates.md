@@ -5,6 +5,9 @@ groupId: org.datasyslab
 artifactId: geospark-sql
 version: 0.9.1
 ```
+GeoSpark SQL requires GeoSpark core. Click here: [GeoSpark core Maven Central coordinate](https://github.com/DataSystemsLab/GeoSpark/wiki/GeoSpark-Maven-Central-Coordinates).
+
+
 ---
 Sometimes GeoSpark SQL has a SNAPSHOT version for the upcoming release. "SNAPSHOT" is in uppercase.
 ```
