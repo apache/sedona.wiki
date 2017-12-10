@@ -1,4 +1,3 @@
-# GeoSparkSQL constructors
 Note: UUIDs ensures the shape uniqueness of a geometry.
 ### ST_GeomFromWKT (Wkt:string, UUID1, UUID2, ...)
 
