@@ -25,7 +25,11 @@ GeoSpark contains three modules:
   * [Advanced Tutorial: Tune your GeoSpark Application](./Advanced-Tutorial-Tune-your-GeoSpark-Application)
 * GeoSpark SQL
   * [Latest Runnable DEMO](./GeoSparkSQL-Runnable-DEMO)
-  * [Tutorial](./GeoSparkSQL-Tutorial)
+  * [Overview](./GeoSparkSQL-Tutorial)
+  * [Constructor](./GeoSparkSQL-Constructor)
+  * [Function](./GeoSparkSQL-Function)
+  * [Aggregate function](./GeoSparkSQL-AggregateFunction)
+  * [Predicate](./GeoSparkSQL-Predicate)
 * GeoSpark visualization extension (GeoSpark viz)
   * [Release notes (Legacy)](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates (Legacy)](./Babylon-Maven-Central-Coordinates)
