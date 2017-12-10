@@ -30,6 +30,7 @@ GeoSpark contains three modules:
   * [Aggregate function](./GeoSparkSQL-AggregateFunction)
   * [Predicate](./GeoSparkSQL-Predicate)
   * [Query optimizer](./GeoSparkSQL-Optimizer)
+  * [Parameter tuning](./GeoSparkSQL-Parameter)
   * [Latest Runnable DEMO](./GeoSparkSQL-Runnable-DEMO)
 * GeoSpark visualization extension (GeoSpark viz)
   * [Release notes (Legacy)](./Babylon-Full-Version-Release-notes)
