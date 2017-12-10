@@ -19,3 +19,58 @@ Spark SQL example:
 ```
 select ST_ConvexHull(polygondf.countyshape) from polygondf
 ```
+
+### ST_Envelope (A:geometry)
+
+Introduction:
+
+*Return the envelop boundary of A*
+
+Spark SQL example:
+```
+select ST_Envelope(polygondf.countyshape) from polygondf
+```
+
+### ST_Length (A:geometry)
+
+Introduction:
+
+*Return the perimeter of A*
+
+Spark SQL example:
+```
+select ST_Length(polygondf.countyshape) from polygondf
+```
+
+### ST_Area (A:geometry)
+
+Introduction:
+
+*Return the area of A*
+
+Spark SQL example:
+```
+select ST_Area(polygondf.countyshape) from polygondf
+```
+
+### ST_Centroid (A:geometry)
+
+Introduction:
+
+*Return the centroid point of A*
+
+Spark SQL example:
+```
+select ST_Centroid(polygondf.countyshape) from polygondf
+```
+
+### ST_Transform (A:geometry, SourceCRS:string, TargetCRS:string)
+
+Introduction:
+
+*Transform the Spatial Reference System / Coordinate Reference System of A, from SourceCRS to TargetCRS*
+
+Spark SQL example:
+```
+select ST_Transform(polygondf.countyshape, 'epsg:4326','epsg:3857',true) from polygondf
+```
