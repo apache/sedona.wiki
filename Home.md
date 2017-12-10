@@ -25,7 +25,7 @@ GeoSpark contains three modules:
   * [Advanced Tutorial: Tune your GeoSpark Application](./Advanced-Tutorial-Tune-your-GeoSpark-Application)
 * GeoSpark SQL
   * [Latest Runnable DEMO](./GeoSparkSQL-Runnable-DEMO)
-  * [Overview](./GeoSparkSQL-Tutorial)
+  * [Overview](./GeoSparkSQL-Overview)
   * [Constructor](./GeoSparkSQL-Constructor)
   * [Function](./GeoSparkSQL-Function)
   * [Aggregate function](./GeoSparkSQL-AggregateFunction)
