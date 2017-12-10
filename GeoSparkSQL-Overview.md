@@ -20,7 +20,14 @@ GeoSparkSQL supports SparkSQL query optimizer, documentation is [Here](./GeoSpar
 # Usage
 
 1. Add GeoSpark-core and GeoSparkSQL into your project POM.xml or build.sbt
-2. Add the following line after your SparkSession declaration:
+2. Declare your Spark Session
+```
+sparkSession = SparkSession.builder().
+      config("spark.serializer",classOf[KryoSerializer].getName).
+      config("spark.kryo.registrator", classOf[GeoSparkKryoRegistrator].getName).
+      master("local[*]").appName("myGeoSparkSQLdemo").getOrCreate()
+```
+3. Add the following line after your SparkSession declaration:
 ```
 GeoSparkSQLRegistrator.registerAll(sparkSession.sqlContext)
 ```
