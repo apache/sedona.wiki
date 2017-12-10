@@ -27,5 +27,30 @@ RangeJoin polygonshape#20: geometry, pointshape#43: geometry, false
 ```
 
 ## Distance join
+Introduction:
 
+*Find geometries from A and geometries from B such that the internal Euclidean distance of each geometry pair is less or equal than a certain distance*
+
+Spark SQL Example:
+
+*Only consider "fully within a certain distance"*
+```
+select * from pointdf1, pointdf2 where ST_Distance(pointdf1.pointshape1,pointdf2.pointshape2) < 2
+```
+
+*Consider "intersects within a certain distance"*
+```
+select * from pointdf1, pointdf2 where ST_Distance(pointdf1.pointshape1,pointdf2.pointshape2) <= 2
+```
+
+Spark SQL Physical plan:
+```
+== Physical Plan ==
+DistanceJoin pointshape1#12: geometry, pointshape2#33: geometry, 2.0, true
+:- Project [st_point(cast(_c0#0 as decimal(24,20)), cast(_c1#1 as decimal(24,20)), myPointId) AS pointshape1#12]
+:  +- *FileScan csv
++- Project [st_point(cast(_c0#21 as decimal(24,20)), cast(_c1#22 as decimal(24,20)), myPointId) AS pointshape2#33]
+   +- *FileScan csv
+
+```
 ## Predicate pushdown
