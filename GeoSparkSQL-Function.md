@@ -8,3 +8,14 @@ Spark SQL example:
 ```
 select ST_Distance(polygondf.countyshape, polygondf.countyshape) from polygondf
 ```
+
+### ST_ConvexHull (A:geometry)
+
+Introduction:
+
+*Return the Convex Hull of polgyon A*
+
+Spark SQL example:
+```
+select ST_ConvexHull(polygondf.countyshape) from polygondf
+```
