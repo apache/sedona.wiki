@@ -1,4 +1,6 @@
-Initiated by Arizona State University
+Initiated by
+
+Arizona State University
 
 Data Systems Lab
 
