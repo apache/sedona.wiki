@@ -1,1 +1,31 @@
-# GeoSparkSQL Optimizer
+GeoSpark Spatial operators fully supports Apache SparkSQL query optimizer. It has the following query optimization features:
+* Automatically optimizes range join query and distance join query.
+* Automatically performs predicate pushdown.
+
+## Range join
+Introduction:
+
+*Find geometries from A and geometries from B such that each geometry pair satisfies a certain predicate*
+
+Spark SQL Example:
+
+```
+select * from polygondf, pointdf where ST_Contains(polygondf.polygonshape,pointdf.pointshape)
+select * from polygondf, pointdf where ST_Intersects(polygondf.polygonshape,pointdf.pointshape)
+select * from pointdf, polygondf where ST_Within(pointdf.pointshape, polygondf.polygonshape)
+
+```
+Spark SQL Physical plan:
+```
+== Physical Plan ==
+RangeJoin polygonshape#20: geometry, pointshape#43: geometry, false
+:- Project [st_polygonfromenvelope(cast(_c0#0 as decimal(24,20)), cast(_c1#1 as decimal(24,20)), cast(_c2#2 as decimal(24,20)), cast(_c3#3 as decimal(24,20)), mypolygonid) AS polygonshape#20]
+:  +- *FileScan csv
++- Project [st_point(cast(_c0#31 as decimal(24,20)), cast(_c1#32 as decimal(24,20)), myPointId) AS pointshape#43]
+   +- *FileScan csv
+
+```
+
+## Distance join
+
+## Predicate pushdown
