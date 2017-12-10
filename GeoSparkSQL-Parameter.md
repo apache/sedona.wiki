@@ -1,5 +1,3 @@
-# GeoSparkSQL Parameter
-
 ## Usage
 GeoSparkSQL supports many parameters. To change their values,
 1. Set it through SparkConf:
