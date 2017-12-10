@@ -13,5 +13,7 @@ GeoSparkSQL supports SQL/MM Part3 Spatial SQL Standard. It includes four kinds o
   * Example: ST_Contains (A, B). Check if A fully contains B. Return "True" if yes, else return "False".
   * Documentation: [Here](./GeoSparkSQL-Predicate)
 
+GeoSparkSQL supports SparkSQL query optimizer, documentation is [Here](./GeoSparkSQL-Optimizer)
+
 
 
