@@ -1,3 +1,5 @@
+# Introduction
+
 GeoSparkSQL supports SQL/MM Part3 Spatial SQL Standard. It includes four kinds of SQL operators as follows. All these operators can be directly called through sparkSession.sql("YOUR_SQL").
 
 * Constructor: Construct a Geometry given an input string or coordinates
@@ -15,5 +17,10 @@ GeoSparkSQL supports SQL/MM Part3 Spatial SQL Standard. It includes four kinds o
 
 GeoSparkSQL supports SparkSQL query optimizer, documentation is [Here](./GeoSparkSQL-Optimizer)
 
+# Usage
 
-
+1. Add GeoSpark-core and GeoSparkSQL into your project POM.xml or build.sbt
+2. Add the following line after your SparkSession declaration:
+```
+GeoSparkSQLRegistrator.registerAll(sparkSession.sqlContext)
+```
