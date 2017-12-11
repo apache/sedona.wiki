@@ -1,4 +1,4 @@
-Note: UUIDs ensures the shape uniqueness of a geometry.
+Note: UUIDs ensure the shape uniqueness of a geometry.
 ### ST_GeomFromWKT (Wkt:string, UUID1, UUID2, ...)
 
 Introduction:
@@ -20,6 +20,7 @@ Spark SQL example:
 ```
 select ST_GeomFromGeoJSON(polygontable._c0) as polygonshape from polygontable
 ```
+Regarding how to read JSON files in Spark, read [the document from DataBricks](https://docs.databricks.com/spark/latest/data-sources/read-json.html)
 
 
 ### ST_Point (X:decimal, Y:decimal, UUID1, UUID2, ...)
