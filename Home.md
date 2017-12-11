@@ -36,7 +36,7 @@ GeoSpark contains three modules:
   * [Release notes (Legacy)](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates (Legacy)](./Babylon-Maven-Central-Coordinates)
   * [GeoSpark viz and GeoSpark core compatibility (Legacy)](./Babylon-GeoSpark-compatibility)
-  * [Latest Runnable DEMO](./Babylon-Runnable-DEMO)
-  * [Tutorial](./Babylon-Tutorial)
+  * [Latest Runnable DEMO](./GeoSparkViz-Runnable-DEMO)
+  * [Tutorial](./GeoSparkViz-Tutorial)
   * [Scala and Java API](./Babylon-Scala-and-Java-API)
 
