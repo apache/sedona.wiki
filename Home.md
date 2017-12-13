@@ -4,7 +4,7 @@ GeoSpark contains three modules:
 | Name  |  API |  Spark compatibility|Dependency|
 |---|---|---|---|
 | GeoSpark-core  | RDD  | Supports Spark 2.X/1.X  | Spark-core|
-| GeoSpark-SQL  | SQL/DataFrame  |  Supports Spark 2.1 | Spark-core, Spark-SQL, GeoSpark-core|
+| GeoSpark-SQL  | SQL/DataFrame  |  Supports SparkSQL 2.1, 2.2 | Spark-core, Spark-SQL, GeoSpark-core|
 |  GeoSpark-Viz |  RDD |  Supports Spark 2.X/1.X |Spark-core, GeoSpark-core|
 
 * Core: GeoSpark SpatialRDDs and Query Operators. 
