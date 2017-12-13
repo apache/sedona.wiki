@@ -4,19 +4,26 @@ Please add the following dependencies into your POM.xml or build.sbt
 ```
 groupId: org.datasyslab
 artifactId: geospark
-version: 1.0.0
+version: 1.0.1
 ```
-## GeoSpark-SQL (Currently only supports Spark 2.1)
+## GeoSpark-SQL
+### For SparkSQL-2.2 and later
 ```
 groupId: org.datasyslab
 artifactId: geospark-sql
-version: 1.0.0
+version: 1.0.1
+```
+### For SparkSQL-2.1
+```
+groupId: org.datasyslab
+artifactId: geospark-sql_2.1
+version: 1.0.1
 ```
 ## GeoSpark-Viz 
 ```
 groupId: org.datasyslab
 artifactId: geospark-viz
-version: 1.0.0
+version: 1.0.1
 ```
 ---
 
