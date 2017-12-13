@@ -1,10 +1,10 @@
 ## v1.0.1
 ### GeoSpark Core:
-* Fixed Issue (https://github.com/DataSystemsLab/GeoSpark/issues/170)
+* Fixed Issue #[170](https://github.com/DataSystemsLab/GeoSpark/issues/170)
 ### GeoSpark SQL:
-* Initial release: fully supports SQL/MM-Part3 Spatial SQL standard
+* Fixed Issue #[171](https://github.com/DataSystemsLab/GeoSpark/issues/171)
+* Add the support of SparkSQL 2.2. GeoSpark-SQL for Spark 2.1 is published separately ([Maven Coordinates](./GeoSpark-All-Modules-Maven-Central-Coordinates)).
 ### GeoSpark Viz
-* Republish GeoSpark Viz under "GeoSparkViz" folder. All "Babylon" strings have been replaced to "GeoSparkViz"
 ---
 ## v1.0.0
 ### GeoSpark Core:
