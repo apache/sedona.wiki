@@ -5,6 +5,8 @@
 * Fixed Issue #[171](https://github.com/DataSystemsLab/GeoSpark/issues/171)
 * Added the support of SparkSQL 2.2. GeoSpark-SQL for Spark 2.1 is published separately ([Maven Coordinates](./GeoSpark-All-Modules-Maven-Central-Coordinates)).
 ### GeoSpark Viz
+None
+
 ---
 ## v1.0.0
 ### GeoSpark Core:
