@@ -1,28 +1,52 @@
+## Spatial SQL
+GeoSparkSQL fully supports Apache Spark SQL. Features are as follows:
+
+  * Supports SQL/MM-Part3, Spatial SQL standard 
+  * Supports pure Spark SQL statement. No DSL style any more!
+  * Supports Spark query optimizer: the beloved GeoSpark Spatial Join / predicate pushdown!
+  * Supports multiple GeoSpark parameters: take the control of your own program!
+  * Supports constructors, functions, aggregate functions, and predicates!
+
 ## Spatial Resilient Distributed Datasets (SRDDs)
+Supported Spatial RDDs: PointRDD, RectangleRDD, PolygonRDD, LineStringRDD
 
-GeoSpark extends RDDs to form Spatial RDDs (SRDDs) and efficiently partitions SRDD data elements across machines and introduces novel parallelized spatial (geometric operations that follows the Open Geosptial Consortium (OGC) standard) transformations and actions (for SRDD) that provide a more intuitive interface for users to write spatial data analytics programs. Moreover, GeoSpark extends the SRDD layer to execute spatial queries (e.g., Range query, KNN query, and Join query) on large-scale spatial datasets. After geometrical objects are retrieved in the Spatial RDD layer, users can invoke spatial query processing operations provided in the Spatial Query Processing Layer of GeoSpark which runs over the in-memory cluster, decides how spatial object-relational tuples could be stored, indexed, and accessed using SRDDs, and returns the spatial query results required by user.
+The generic SpatialRDD supports heterogenous geometries:
 
-**Supported Spatial RDDs: PointRDD, RectangleRDD, PolygonRDD, LineStringRDD**
+* Point
+* Polygon
+* Line string
+* Multi-point
+* Multi-polygon
+* Multi-line string
+* GeometryCollection
+* Circle
 
 
-## Important features
+## Supported input data format
 
-### Spatial partitioning
+**Native input format support**: 
 
-GeoSpark supports R-Tree (**GridType.RTREE**) and Voronoi diagram (**GridType.VORONOI**) spatial partitioning methods. Spatial partitioning is to repartition RDD according to objects' spatial locations. Spatial join on spatial paritioned RDD will be very fast.
+* CSV
+* TSV
+* WKT
+* GeoJSON (single-line compact format)
+* NASA Earth Data NetCDF/HDF
+* ESRI ShapeFile(.shp, .shx, .dbf)
 
-### Spatial Index
+**User-supplied input format mapper**: Any single-line input formats
 
-GeoSpark supports two Spatial Indexes, Quad-Tree (**IndexType.QUADTREE**) and R-Tree (**IndexType.RTREE**). Quad-Tree doesn't support Spatial K Nearest Neighbors query.
+## Spatial Partitioning
+Supported Spatial Partitioning techniques: Quad-Tree (recommend), KDB-Tree (recommend), R-Tree, Voronoi diagram, Uniform grids (Experimental), Hilbert Curve (Experimental)
 
-### Geometrical operation
+## Spatial Index
+Supported Spatial Indexes: Quad-Tree and R-Tree. R-Tree supports Spatial K Nearest Neighbors query.
 
-GeoSpark currently provides native support for Inside, Overlap, DatasetBoundary, Minimum Bounding Rectangle and Polygon Union in SRDDS following [Open Geospatial Consortium (OGC) standard](http://www.opengeospatial.org/standards).
+## Geometrical operation
+DatasetBoundary, Minimum Bounding Rectangle, Polygon Union
 
-### Spatial Operation
+## Spatial Operation
+Spatial Range Query, Distance Join Query, Spatial Join Query (Inside and Overlap), and Spatial K Nearest Neighbors Query.
 
-GeoSpark so far provides **Spatial Range Query**, **Spatial Join Query**, **Distance Join Query** and **Spatial K Nearest Neighbors Query**.
+## Coordinate Reference System (CRS) Transformation (aka. Coordinate projection)
 
-### Coordinate Reference System (CRS) Transformation (aka. Coordinate projection)
-
-GeoSpark allows users to transform the original CRS (e.g., degree based coordinates such as EPSG:4326 and WGS84) to any other CRS (e.g., meter based coordinates such as EPSG:3005) so that it can accurately process both geographic data and geometrical data. Please specify your desired CRS in GeoSpark Spatial RDD constructor ([Example](https://github.com/DataSystemsLab/GeoSpark/blob/master/core/src/main/scala/org/datasyslab/geospark/showcase/ScalaExample.scala#L221)).
+GeoSpark allows users to transform the original CRS (e.g., degree based coordinates such as EPSG:4326 and WGS84) to any other CRS (e.g., meter based coordinates such as EPSG:3857) so that it can accurately process both geographic data and geometrical data. Please specify your desired CRS in GeoSpark Spatial RDD constructor ([Example](https://github.com/DataSystemsLab/GeoSpark/blob/master/core/src/main/scala/org/datasyslab/geospark/showcase/ScalaExample.scala#L221)).
