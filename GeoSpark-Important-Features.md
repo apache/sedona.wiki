@@ -8,7 +8,7 @@ GeoSparkSQL fully supports Apache Spark SQL. Features are as follows:
   * Supports constructors, functions, aggregate functions, and predicates!
 
 ## Spatial Resilient Distributed Datasets (SRDDs)
-Supported Spatial RDDs: PointRDD, RectangleRDD, PolygonRDD, LineStringRDD
+Supported typed Spatial RDDs: PointRDD, RectangleRDD, PolygonRDD, LineStringRDD
 
 The generic SpatialRDD supports heterogenous geometries:
 
