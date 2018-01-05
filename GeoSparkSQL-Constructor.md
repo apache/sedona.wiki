@@ -101,6 +101,9 @@ SparkSQL example:
 ```
 var spatialRDD = new SpatialRDD[Geometry]
 spatialRDD.rawSpatialRDD = ShapefileReader.readToGeometryRDD(sparkSession.sparkContext, shapefileInputLocation)
-var spatialDataFrame = Adapter.toDf(spatialRDD,sparkSession)
-spatialDataFrame.show()
+var rawSpatialDf = Adapter.toDf(spatialRDD,sparkSession)
+rawSpatialDf.createOrReplaceTempView("rawSpatialDf")
+var spatialDf = sparkSession.sql("SELECT ST_GeomFromWKT(rddshape), _c1, _c2 FROM rawSpatialDf")
+spatialDf.show()
+spatialDf.printSchema()
 ```
