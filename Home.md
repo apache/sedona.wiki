@@ -1,3 +1,5 @@
+Page hit count (since Jan. 2018): [![HitCount](http://hits.dwyl.io/DataSystemsLab/GeoSpark.svg)](http://hits.dwyl.io/DataSystemsLab/GeoSpark)
+
 # GeoSpark Wiki
 GeoSpark contains three modules:
 
