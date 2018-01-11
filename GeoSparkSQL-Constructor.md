@@ -18,8 +18,13 @@ Introduction:
 
 Spark SQL example:
 ```
-select ST_GeomFromGeoJSON(polygontable._c0) as polygonshape from polygontable
+var polygonJsonDf = sparkSession.read.format("csv").option("delimiter","\t").option("header","false").load(geoJsonGeomInputLocation)
+polygonJsonDf.createOrReplaceTempView("polygontable")
+polygonJsonDf.show()
+var polygonDf = sparkSession.sql("select ST_GeomFromGeoJSON(polygontable._c0) as countyshape from polygontable")
+polygonDf.show()
 ```
+
 Regarding how to read JSON files in Spark, read [the document from DataBricks](https://docs.databricks.com/spark/latest/data-sources/read-json.html)
 
 
