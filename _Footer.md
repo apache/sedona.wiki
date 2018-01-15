@@ -1,1 +1,1 @@
-Copyright (c) 2015 - 2017 GeoSpark Development Team
+Copyright (c) 2015 - 2018 GeoSpark Development Team
