@@ -33,7 +33,7 @@ GeoSpark contains three modules:
   * [Predicate](./GeoSparkSQL-Predicate)
   * [Query optimizer](./GeoSparkSQL-Optimizer)
   * [Parameter tuning](./GeoSparkSQL-Parameter)
-  * [Latest Runnable DEMO](./GeoSparkSQL-Runnable-DEMO)
+  * [Latest Runnable DEMO](./GeoSparkSQL-Runnable-DEMO.md)
 * GeoSpark visualization extension (GeoSpark viz)
   * [Release notes (Legacy)](./Babylon-Full-Version-Release-notes)
   * [Maven Central Coordinates (Legacy)](./Babylon-Maven-Central-Coordinates)
