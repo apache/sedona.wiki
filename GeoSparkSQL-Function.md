@@ -64,11 +64,13 @@ Spark SQL example:
 select ST_Centroid(polygondf.countyshape) from polygondf
 ```
 
-### ST_Transform (A:geometry, SourceCRS:string, TargetCRS:string)
+### ST_Transform (A:geometry, SourceCRS:string, TargetCRS:string, [Optional]UseLongitudeLatitudeOrder:Boolean)
 
 Introduction:
 
 *Transform the Spatial Reference System / Coordinate Reference System of A, from SourceCRS to TargetCRS*
+
+By default, ST_Transform assumes Longitude/Latitude is your coordinate X/Y. If this is not the case, set UseLongitudeLatitudeOrder as "false".
 
 Spark SQL example:
 ```
